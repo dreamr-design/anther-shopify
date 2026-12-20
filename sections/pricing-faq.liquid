@@ -1,0 +1,86 @@
+<section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h2 class="section-title" id="faq-title">{{ section.settings.heading }}</h2>
+          <img src="{{ 'img-faq-tulips.jpg' | asset_url }}" alt="A white jug of white tulips on a wooden bedside table in soft morning light" width="1600" height="1182" loading="lazy">
+        </div>
+        <div>
+          <details open><summary>Where do you deliver?</summary><p>{{ section.settings.text_2 }}</p></details>
+          <details><summary>Can I skip a week?</summary><p>{{ section.settings.text_3 }}</p></details>
+          <details><summary>How do I make them last?</summary><p>{{ section.settings.text_4 }}</p></details>
+          <details><summary>Do I need a vase?</summary><p>{{ section.settings.text_5 }}</p></details>
+          <details><summary>What if a flower isn't available?</summary><p>{{ section.settings.text_6 }}</p></details>
+          <details><summary>Can I send a subscription as a gift?</summary><p>{{ section.settings.text_7 }}</p></details>
+          <details><summary>How do I cancel?</summary><p>{{ section.settings.text_8 }}</p></details>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Before you subscribe.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Questions"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Before you <em>subscribe.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Anywhere within twelve miles of the studio in Kensington, which covers most of Philadelphia, Camden and the nearer suburbs. The Studio plan also reaches Center City offices and the Main Line. Enter your address at checkout and we will tell you straight away."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Yes, as often as you like. Skip, pause, or change size from your account before 9pm on Sunday and that Wednesday is not charged. Going away for a month? Pause and we will hold your place."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Every box comes with a care card for that week's stems. The short version: recut the stems at an angle, use cool clean water, change it every two days, and keep them away from the fruit bowl and the radiator."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "The Posy and Armful arrive tied, in a water pouch, so you will need something to put them in. Armful subscribers get a glass vase with their first box. The Statement arrives in a ceramic vase that we collect and swap each month."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "That is the whole idea. We never promise specific stems, only the size, the season and your palette notes. If a frost takes the dahlias, you get what survived it, and the market report tells you why."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Yes. Choose four, eight or twelve deliveries, add a handwritten card, and we will send the first box on the date you pick. Gifts never renew by themselves."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "From your account, any time, with no fee. If you cancel after Sunday night, the coming Wednesday still goes out."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Before you subscribe.",
+      "category": "Subscriptions and rates: Anther Flower Studio"
+    }
+  ]
+}
+{% endschema %}

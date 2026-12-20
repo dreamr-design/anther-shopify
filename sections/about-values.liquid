@@ -1,0 +1,80 @@
+<section class="section" aria-labelledby="values-title">
+      <div class="wrap">
+        <div class="runhead"><span>Anther Weekly, No. 39</span><span>House rules</span><span>p. 22</span></div>
+        <h2 class="section-title" id="values-title">{{ section.settings.heading }}</h2>
+        <div class="values">
+          <article class="reveal"><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text }}</p></article>
+          <article class="reveal"><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_2 }}</p></article>
+          <article class="reveal"><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_3 }}</p></article>
+          <article class="reveal"><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_4 }}</p></article>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "What we won't do, and...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "What we <em>won't</em> do, and what we will."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Grown within sixty miles"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "If it did not grow within sixty miles of the studio, we do not sell it. In January that means dried flowers, forced branches and bulbs. We think that is part of the charm."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "The season picks the flowers"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "We never promise a specific stem, only a size, a mood and your palette notes. Farms tell us what is at its best, and we build from there."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "No foam, no plastic sleeves"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Floral foam is a microplastic that never breaks down. We use chicken wire, pin frogs, paper and water pouches we take back and reuse."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Pay growers first"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Farms name their price before the season starts, and we commit to buying a set share of their cut every week, even the weeks it rains."
+    }
+  ],
+  "presets": [
+    {
+      "name": "What we won't do, and...",
+      "category": "The studio: Anther Flower Studio, Kensington"
+    }
+  ]
+}
+{% endschema %}

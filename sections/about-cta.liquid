@@ -1,0 +1,51 @@
+<section class="section band-delph cta" aria-labelledby="cta-title">
+      <div class="wrap cta__in">
+        <div>
+          <h2 id="cta-title">{{ section.settings.heading }}</h2>
+          <p>{{ section.settings.text }}</p>
+          <div class="btn-row">
+            <a class="btn btn--pollen" href="/pages/contact">Write to the studio <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn--ghost-light" href="{{ section.settings.button_url | default: '/pages/pricing' }}">{{ section.settings.button | escape }}</a>
+          </div>
+        </div>
+        <img class="cta__art" src="{{ 'img-dahlia.svg' | asset_url }}" alt="" width="220" height="330">
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Planning something?...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Planning something? <em>Write to us.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Weddings, dinners, office standing orders, or a question about a stem. Priya answers every event enquiry within two working days."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "See subscriptions"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/pricing"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Planning something?...",
+      "category": "The studio: Anther Flower Studio, Kensington"
+    }
+  ]
+}
+{% endschema %}

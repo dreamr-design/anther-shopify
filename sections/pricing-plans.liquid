@@ -1,0 +1,200 @@
+<section class="section section--flush" id="plans" aria-labelledby="plans-title">
+      <div class="wrap">
+        <h2 class="visually-hidden" id="plans-title">{{ section.settings.heading }}</h2>
+        <p class="cutline label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5 20 17M8.5 16.5 20 7"/></svg>
+          Cut along the line and pick a size
+        </p>
+        <div class="plans">
+          <article class="plan" aria-labelledby="plan-posy">
+            <p class="plan__no">{{ section.settings.text }}</p>
+            <h2 id="plan-posy">{{ section.settings.heading_2 }}</h2>
+            <p class="plan__desc muted">{{ section.settings.text_2 }}</p>
+            <p class="plan__price"><sup>$</sup><span data-weekly="45" data-fortnightly="52">45</span></p>
+            <p class="plan__per" data-cadence>{{ section.settings.text_3 }}</p>
+            <ul><li>12 or so seasonal stems</li><li>Paper wrap and a water pouch</li><li>Care card and flower food</li><li>Skip or pause any week</li><li>10% off workshops</li></ul>
+            <a class="btn btn--line" href="{{ section.settings.button_url | default: '/pages/contact' }}">{{ section.settings.button | escape }}</a>
+          </article>
+          <article class="plan plan--featured" aria-labelledby="plan-armful">
+            <span class="plan__flag">Most kept</span>
+            <p class="plan__no">{{ section.settings.text_4 }}</p>
+            <h2 id="plan-armful">{{ section.settings.heading_3 }}</h2>
+            <p class="plan__desc">{{ section.settings.text_5 }}</p>
+            <p class="plan__price"><sup>$</sup><span data-weekly="75" data-fortnightly="85">75</span></p>
+            <p class="plan__per" data-cadence>{{ section.settings.text_6 }}</p>
+            <ul><li>25 or so seasonal stems</li><li>Glass vase with your first box</li><li>Palette notes: tell us "no orange"</li><li>Last week's stems composted</li><li>10% off workshops</li></ul>
+            <a class="btn btn--pollen" href="/pages/contact">Choose the Armful <span class="arrow" aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="plan" aria-labelledby="plan-statement">
+            <p class="plan__no">{{ section.settings.text_7 }}</p>
+            <h2 id="plan-statement">{{ section.settings.heading_4 }}</h2>
+            <p class="plan__desc muted">{{ section.settings.text_8 }}</p>
+            <p class="plan__price"><sup>$</sup><span data-weekly="125" data-fortnightly="140">125</span></p>
+            <p class="plan__per" data-cadence>{{ section.settings.text_9 }}</p>
+            <ul><li>45 or so seasonal stems</li><li>Arranged, not wrapped</li><li>Ceramic vase, swapped monthly</li><li>Palette notes and a first look</li><li>20% off workshops</li></ul>
+            <a class="btn btn--line" href="{{ section.settings.button_2_url | default: '/pages/contact' }}">{{ section.settings.button_2 | escape }}</a>
+          </article>
+          <article class="plan" aria-labelledby="plan-studio">
+            <p class="plan__no">{{ section.settings.text_10 }}</p>
+            <h2 id="plan-studio">{{ section.settings.heading_5 }}</h2>
+            <p class="plan__desc muted">{{ section.settings.text_11 }}</p>
+            <p class="plan__price"><sup>$</sup><span data-weekly="240" data-fortnightly="270">240</span></p>
+            <p class="plan__per" data-cadence>{{ section.settings.text_12 }}</p>
+            <ul><li>60 stems and up, to your rooms</li><li>Vessels loaned and styled</li><li>Refreshed in person midweek</li><li>10% credit on events</li><li>20% off team workshops</li></ul>
+            <a class="btn btn--line" href="{{ section.settings.button_3_url | default: '/pages/contact' }}">{{ section.settings.button_3 | escape }}</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Plans",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Plans"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "No. 1"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "The Posy"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "About 12 stems, hand-tied. A kitchen table, a desk, a bedside."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "per delivery, every Wednesday"
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Choose the Posy"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "No. 2"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "The <em>Armful</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "About 25 stems. Big enough to split into two jars, which most people do."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "per delivery, every Wednesday"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "No. 3"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "The Statement"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "About 45 stems, arranged in a ceramic vase we swap each month."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_9",
+      "label": "Text 9",
+      "default": "per delivery, every Wednesday"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Choose the Statement"
+    },
+    {
+      "type": "url",
+      "id": "button_2_url",
+      "label": "Button 2: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_10",
+      "label": "Text 10",
+      "default": "No. 4"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "The Studio"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_11",
+      "label": "Text 11",
+      "default": "For offices, restaurants and hotels. Placed and refreshed on site."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_12",
+      "label": "Text 12",
+      "default": "per delivery, every Wednesday"
+    },
+    {
+      "type": "text",
+      "id": "button_3",
+      "label": "Button 3",
+      "default": "Talk to the studio"
+    },
+    {
+      "type": "url",
+      "id": "button_3_url",
+      "label": "Button 3: goes to",
+      "info": "Empty goes to /pages/contact"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Plans",
+      "category": "Subscriptions and rates: Anther Flower Studio"
+    }
+  ]
+}
+{% endschema %}

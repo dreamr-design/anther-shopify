@@ -1,0 +1,105 @@
+<!-- Workshops --><section class="section band-2" id="workshops" aria-labelledby="workshops-title">
+      <div class="wrap">
+        <div class="runhead"><span>Anther Weekly, No. 39</span><span>Workshops</span><span>p. 10</span></div>
+        <div class="spread__head">
+          <h2 class="section-title" id="workshops-title">{{ section.settings.heading }}</h2>
+          <p class="lede muted">{{ section.settings.text }}</p>
+        </div>
+        <ul class="listings">
+          <li class="listing reveal">
+            <p class="listing__date">04<small>Sun, 10am</small></p>
+            <div><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text_2 }}</p></div>
+            <div class="listing__side"><span class="seats">2 seats left</span><span class="listing__price">$95</span></div>
+          </li>
+          <li class="listing reveal">
+            <p class="listing__date">11<small>Sun, 10am</small></p>
+            <div><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_3 }}</p></div>
+            <div class="listing__side"><span class="seats">4 seats left</span><span class="listing__price">$85</span></div>
+          </li>
+          <li class="listing reveal">
+            <p class="listing__date">17<small>Sat, 6pm</small></p>
+            <div><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_4 }}</p></div>
+            <div class="listing__side"><span class="seats">6 seats left</span><span class="listing__price">$120</span></div>
+          </li>
+          <li class="listing reveal">
+            <p class="listing__date">25<small>Sun, 1pm</small></p>
+            <div><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_5 }}</p></div>
+            <div class="listing__side"><span class="seats seats--full">Waitlist</span><span class="listing__price">$110</span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "What's on in October.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "What's on in <em>October.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Six seats a table, flowers from that morning's market, and you take home everything you make. Subscribers save 10 to 20 percent."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "The dahlia clinic"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Handling, conditioning and arranging the last big heads of the year. Three hours, all materials included."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "The hand-tied spiral"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "The one technique every florist uses daily. You will tie three bouquets and leave with the best of them."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Supper table, foam free"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Low, long centerpieces built on chicken wire and pin frogs, with wine and a very small supper."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Dried wreath for winter"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Strawflower, statice, hydrangea and grasses we have been hanging since August."
+    }
+  ],
+  "presets": [
+    {
+      "name": "What's on in October.",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

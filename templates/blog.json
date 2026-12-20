@@ -1,0 +1,22 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "page": {
+      "type": "blog-page",
+      "settings": {}
+    },
+    "posts": {
+      "type": "blog-posts",
+      "settings": {}
+    },
+    "cta": {
+      "type": "blog-cta",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "posts",
+    "cta"
+  ]
+}

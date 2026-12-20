@@ -1,0 +1,123 @@
+<section class="section band-2" aria-labelledby="team-title">
+      <div class="wrap">
+        <div class="runhead"><span>Anther Weekly, No. 39</span><span>Masthead</span><span>p. 23</span></div>
+        <h2 class="section-title" id="team-title">{{ section.settings.heading }}</h2>
+        <ul class="team">
+          <li><div class="avatar" aria-hidden="true"><span>IC</span></div><h3>{{ section.settings.heading_2 }}</h3><p class="role">{{ section.settings.text }}</p><p>{{ section.settings.text_2 }}</p></li>
+          <li><div class="avatar avatar--pollen" aria-hidden="true"><span>TM</span></div><h3>{{ section.settings.heading_3 }}</h3><p class="role">{{ section.settings.text_3 }}</p><p>{{ section.settings.text_4 }}</p></li>
+          <li><div class="avatar avatar--ink" aria-hidden="true"><span>PN</span></div><h3>{{ section.settings.heading_4 }}</h3><p class="role">{{ section.settings.text_5 }}</p><p>{{ section.settings.text_6 }}</p></li>
+          <li><div class="avatar avatar--soft" aria-hidden="true"><span>JO</span></div><h3>{{ section.settings.heading_5 }}</h3><p class="role">{{ section.settings.text_7 }}</p><p>{{ section.settings.text_8 }}</p></li>
+          <li><div class="avatar avatar--line" aria-hidden="true"><span>WH</span></div><h3>{{ section.settings.heading_6 }}</h3><p class="role">{{ section.settings.text_9 }}</p><p>{{ section.settings.text_10 }}</p></li>
+        </ul>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "The masthead.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The <em>masthead.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Ines Calloway"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Founder, head florist"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Writes the market report. Will talk to you about ranunculus for an hour."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Theo Marchetti"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Grower relations"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Drives the Monday run to all fourteen farms and knows every farm dog by name."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Priya Nandakumar"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Weddings and events"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Designs our twenty-four weddings a year and the arches people photograph."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Jules Okafor"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Workshops"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_8",
+      "label": "Text 8",
+      "default": "Teaches the hand-tied spiral to anyone, in about forty minutes."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_6",
+      "label": "Heading 6",
+      "default": "Wren Halvorsen"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_9",
+      "label": "Text 9",
+      "default": "Studio and deliveries"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_10",
+      "label": "Text 10",
+      "default": "Runs Wednesday: the route, the van, the text that says we are close."
+    }
+  ],
+  "presets": [
+    {
+      "name": "The masthead.",
+      "category": "The studio: Anther Flower Studio, Kensington"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,67 @@
+<section class="pagehead wrap" aria-labelledby="page-title">
+      <div class="runhead"><span>Anther Weekly, No. 39</span><span>Subscriber rates</span><span>p. 14</span></div>
+      <div class="pagehead__grid">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1 id="page-title">{{ section.settings.heading }}</h1>
+        </div>
+        <div>
+          <p class="lede">{{ section.settings.text_2 }}</p>
+          <div class="toggle" role="group" aria-label="Delivery frequency">
+            <button type="button" data-billing="weekly" aria-pressed="true">{{ section.settings.button | escape }}</button>
+            <button type="button" data-billing="fortnightly" aria-pressed="false">{{ section.settings.button_2 | escape }}</button>
+          </div>
+          <p class="toggle-note" id="billing-note" aria-live="polite">{{ section.settings.text_3 }}</p>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Subscribe to the season.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Subscriptions"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Subscribe to the <em>season.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "One arrangement, designed each Tuesday from what the farms cut on Monday. Weekly or every other week, with any week skipped before Sunday night."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "Weekly"
+    },
+    {
+      "type": "text",
+      "id": "button_2",
+      "label": "Button 2",
+      "default": "Fortnightly"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Weekly: a new arrangement every Wednesday."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Subscribe to the season.",
+      "category": "Subscriptions and rates: Anther Flower Studio"
+    }
+  ]
+}
+{% endschema %}

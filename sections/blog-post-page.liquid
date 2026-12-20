@@ -1,0 +1,46 @@
+<article class="post" aria-labelledby="page-title">
+      <header class="pagehead wrap post__head">
+        <div class="runhead"><span>Anther Weekly, No. 39</span><span>The journal</span><span>p. 27</span></div>
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h1 id="page-title">{{ article.title | escape }}</h1>
+        <p class="lede post__deck">{{ article.excerpt_or_content | strip_html | truncate: 200 | escape }}</p>
+        <p class="post__meta"><span>Anther Weekly</span><span>{{ article.published_at | date: '%B %-d, %Y' }}</span><span>Coral Street, Kensington</span></p>
+      </header>
+
+      <figure class="post__lead wrap">
+        <img src="{% if article.image %}{{ article.image | image_url: width: 1200 }}{% else %}{{ 'img-blog-early-frost.svg' | asset_url }}{% endif %}" alt="{% if article.image %}{{ article.image.alt | escape }}{% else %}A blue garden rose standing among snowflakes and frosted grass under a crescent moon{% endif %}" width="400" height="500">
+      </figure>
+
+      <div class="wrap">
+        <div class="post-body">
+          {{ article.content }}
+        </div>
+
+        <p class="post__back"><a class="textlink" href="/blogs/news"><span aria-hidden="true">&larr;</span> Back to the journal</a></p>
+      </div>
+    </article>
+
+{% schema %}
+{
+  "name": "A journal note:...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "From the cutting room"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "article"
+    ]
+  },
+  "presets": [
+    {
+      "name": "A journal note:...",
+      "category": "A journal note: Anther Flower Studio"
+    }
+  ]
+}
+{% endschema %}

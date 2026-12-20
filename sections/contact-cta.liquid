@@ -1,0 +1,51 @@
+<section class="section band-delph cta" aria-labelledby="cta-title">
+      <div class="wrap cta__in">
+        <div>
+          <h2 id="cta-title">{{ section.settings.heading }}</h2>
+          <p>{{ section.settings.text }}</p>
+          <div class="btn-row">
+            <a class="btn btn--pollen" href="/pages/pricing">See subscriptions <span class="arrow" aria-hidden="true">&rarr;</span></a>
+            <a class="btn btn--ghost-light" href="{{ section.settings.button_url | default: '/#season' }}">{{ section.settings.button | escape }}</a>
+          </div>
+        </div>
+        <img class="cta__art" src="{{ 'img-dahlia.svg' | asset_url }}" alt="" width="220" height="330">
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Rather just see the...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Rather just <em>see the flowers?</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Read this week's market report, then pick a size. Your first box arrives on Wednesday."
+    },
+    {
+      "type": "text",
+      "id": "button",
+      "label": "Button",
+      "default": "This week's stems"
+    },
+    {
+      "type": "url",
+      "id": "button_url",
+      "label": "Button: goes to",
+      "info": "Empty goes to /#season"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Rather just see the...",
+      "category": "Write to the studio: Anther Flower Studio"
+    }
+  ]
+}
+{% endschema %}

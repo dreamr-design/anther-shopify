@@ -1,0 +1,47 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "cover": {
+      "type": "home-cover",
+      "settings": {}
+    },
+    "letter": {
+      "type": "home-letter",
+      "settings": {}
+    },
+    "season": {
+      "type": "home-season",
+      "settings": {}
+    },
+    "subscriptions": {
+      "type": "home-subscriptions",
+      "settings": {}
+    },
+    "events": {
+      "type": "home-events",
+      "settings": {}
+    },
+    "workshops": {
+      "type": "home-workshops",
+      "settings": {}
+    },
+    "letters": {
+      "type": "home-letters",
+      "settings": {}
+    },
+    "cta": {
+      "type": "home-cta",
+      "settings": {}
+    }
+  },
+  "order": [
+    "cover",
+    "letter",
+    "season",
+    "subscriptions",
+    "events",
+    "workshops",
+    "letters",
+    "cta"
+  ]
+}

@@ -1,0 +1,47 @@
+{% paginate blog.articles by 6 %}
+<section class="section section--flush" aria-labelledby="posts-title">
+      <div class="wrap">
+        <h2 class="visually-hidden" id="posts-title">{{ section.settings.heading }}</h2>
+        <div class="posts">
+          {% for article in blog.articles %}
+            <article class="post-card">
+              <figure class="post-card__photo"><img src="{% if article.image %}{{ article.image | image_url: width: 1200 }}{% else %}{{ 'img-blog-early-frost.svg' | asset_url }}{% endif %}" alt="{% if article.image %}{{ article.image.alt | escape }}{% else %}A blue garden rose standing among snowflakes and frosted grass under a crescent moon{% endif %}" width="400" height="500" loading="lazy"></figure>
+              <p class="post-card__meta"><span class="post-card__dept">From the cutting room</span><span>{{ article.published_at | date: '%B %-d, %Y' }}</span></p>
+              <h3 class="post-card__title"><a href="{{ article.url }}">{{ article.title | escape }}</a></h3>
+              <p class="post-card__excerpt">{{ article.excerpt_or_content | strip_html | truncate: 200 | escape }}</p>
+            </article>
+          {% endfor %}
+        </div>
+
+        <nav class="pagination" aria-label="Blog pages">
+          {% if paginate.previous %}<a class="pagination__edge" href="{{ paginate.previous.url }}"><span aria-hidden="true">&larr;</span> Newer notes</a>{% endif %}
+          {% if paginate.next %}<a class="pagination__edge pagination__edge--older" href="{{ paginate.next.url }}">Older notes <span aria-hidden="true">&rarr;</span></a>{% endif %}
+        </nav>
+      </div>
+    </section>
+{% endpaginate %}
+
+{% schema %}
+{
+  "name": "Latest posts",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Latest posts"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "blog"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Latest posts",
+      "category": "The journal: notes from Anther Flower Studio"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,69 @@
+<section class="section" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h2 class="section-title" id="timeline-title">{{ section.settings.heading }}</h2>
+        <ol class="timeline">
+          <li><b>2017</b><p>{{ section.settings.text_2 }}</p></li>
+          <li><b>2018</b><p>{{ section.settings.text_3 }}</p></li>
+          <li><b>2019</b><p>{{ section.settings.text_4 }}</p></li>
+          <li><b>2022</b><p>{{ section.settings.text_5 }}</p></li>
+          <li><b>2026</b><p>{{ section.settings.text_6 }}</p></li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Nine years, one rule.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Back issues"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Nine years, <em>one rule.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "A Saturday stall at Front Street with three farms and a chalkboard."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Forty weekly subscribers, delivered by bicycle."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "The Coral Street studio opens. The last brick of floral foam leaves with the previous tenant."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "First workshop table, first wedding season, fourteenth partner farm."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Issue No. 39 of the year, 1,140 subscribers, and still one van."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Nine years, one rule.",
+      "category": "The studio: Anther Flower Studio, Kensington"
+    }
+  ]
+}
+{% endschema %}

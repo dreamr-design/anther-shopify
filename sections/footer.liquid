@@ -1,0 +1,187 @@
+<footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div><p class="footer__blurb">{{ section.settings.text }}</p></div>
+        <div><h2>{{ section.settings.heading }}</h2><ul><li><a href="{{ section.settings.link_url | default: '/' }}">{{ section.settings.link | escape }}</a></li><li><a href="{{ section.settings.link_2_url | default: '/pages/pricing' }}">{{ section.settings.link_2 | escape }}</a></li><li><a href="{{ section.settings.link_3_url | default: '/pages/about' }}">{{ section.settings.link_3 | escape }}</a></li><li><a href="{{ section.settings.link_4_url | default: '/blogs/news' }}">{{ section.settings.link_4 | escape }}</a></li><li><a href="{{ section.settings.link_5_url | default: '/pages/contact' }}">{{ section.settings.link_5 | escape }}</a></li></ul></div>
+        <div><h2>{{ section.settings.heading_2 }}</h2><ul><li>{{ section.settings.text_2 | escape }}</li><li>{{ section.settings.text_3 | escape }}</li><li>{{ section.settings.text_4 | escape }}</li></ul></div>
+        <div><h2>{{ section.settings.heading_3 }}</h2><ul><li><a href="{{ section.settings.link_6_url | default: 'mailto:support@dreamr.design' }}">{{ section.settings.link_6 | escape }}</a></li><li><a href="{{ section.settings.link_7_url | default: '/pages/contact' }}">{{ section.settings.link_7 | escape }}</a></li><li><a href="{{ section.settings.link_8_url | default: '/#workshops' }}">{{ section.settings.link_8 | escape }}</a></li></ul></div>
+      </div>
+      <p class="footer__word" aria-hidden="true">{{ section.settings.text_5 }}</p>
+      <div class="footer__legal"><span>&copy; {{ 'now' | date: '%Y' }} {{ section.settings.text_6 | escape }}</span><span>{{ section.settings.text_7 | escape }}</span></div>
+      {% if settings.footer_credit %}<p class="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>{% endif %}
+    </div>
+  </footer>
+
+{% schema %}
+{
+  "name": "Footer",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "A flower studio in Kensington, Philadelphia. Everything we sell was growing within sixty miles of the shop this Monday."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Read"
+    },
+    {
+      "type": "text",
+      "id": "link",
+      "label": "Link",
+      "default": "This week"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to /"
+    },
+    {
+      "type": "text",
+      "id": "link_2",
+      "label": "Link 2",
+      "default": "Subscriptions"
+    },
+    {
+      "type": "url",
+      "id": "link_2_url",
+      "label": "Link 2: goes to",
+      "info": "Empty goes to /pages/pricing"
+    },
+    {
+      "type": "text",
+      "id": "link_3",
+      "label": "Link 3",
+      "default": "The studio"
+    },
+    {
+      "type": "url",
+      "id": "link_3_url",
+      "label": "Link 3: goes to",
+      "info": "Empty goes to /pages/about"
+    },
+    {
+      "type": "text",
+      "id": "link_4",
+      "label": "Link 4",
+      "default": "Journal"
+    },
+    {
+      "type": "url",
+      "id": "link_4_url",
+      "label": "Link 4: goes to",
+      "info": "Empty goes to /blogs/news"
+    },
+    {
+      "type": "text",
+      "id": "link_5",
+      "label": "Link 5",
+      "default": "Contact"
+    },
+    {
+      "type": "url",
+      "id": "link_5_url",
+      "label": "Link 5: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Studio"
+    },
+    {
+      "type": "text",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Tue to Sat, 9am to 6pm"
+    },
+    {
+      "type": "text",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Kensington, Philadelphia"
+    },
+    {
+      "type": "text",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Deliveries every Wednesday"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Write to us"
+    },
+    {
+      "type": "text",
+      "id": "link_6",
+      "label": "Link 6",
+      "default": "support@dreamr.design"
+    },
+    {
+      "type": "url",
+      "id": "link_6_url",
+      "label": "Link 6: goes to",
+      "info": "Empty goes to mailto:support@dreamr.design"
+    },
+    {
+      "type": "text",
+      "id": "link_7",
+      "label": "Link 7",
+      "default": "Weddings and events"
+    },
+    {
+      "type": "url",
+      "id": "link_7_url",
+      "label": "Link 7: goes to",
+      "info": "Empty goes to /pages/contact"
+    },
+    {
+      "type": "text",
+      "id": "link_8",
+      "label": "Link 8",
+      "default": "Workshops"
+    },
+    {
+      "type": "url",
+      "id": "link_8_url",
+      "label": "Link 8: goes to",
+      "info": "Empty goes to /#workshops"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "Anther"
+    },
+    {
+      "type": "text",
+      "id": "text_6",
+      "label": "Text 6",
+      "default": "Anther Flower Studio. All rights reserved."
+    },
+    {
+      "type": "text",
+      "id": "text_7",
+      "label": "Text 7",
+      "default": "Grown close. Cut Monday. Yours by Wednesday."
+    }
+  ],
+  "enabled_on": {
+    "groups": [
+      "footer"
+    ]
+  },
+  "presets": [
+    {
+      "name": "Footer"
+    }
+  ]
+}
+{% endschema %}

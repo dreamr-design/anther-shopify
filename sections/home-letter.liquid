@@ -1,0 +1,84 @@
+<!-- Editor's letter + contents --><section class="section band-2" id="letter" aria-labelledby="letter-title">
+      <div class="wrap">
+        <div class="runhead"><span>Anther Weekly, No. 39</span><span>From the studio</span><span>p. 02</span></div>
+        <div class="letter">
+          <div class="reveal">
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="letter-title">{{ section.settings.heading }}</h2>
+            <div class="columns">
+              <p class="dropcap">{{ section.settings.text_2 }}</p>
+              <p>{{ section.settings.text_3 }}</p>
+              <p>{{ section.settings.text_4 }}</p>
+              <p>{{ section.settings.text_5 }}</p>
+            </div>
+            <p class="signoff">Ines Calloway<small>Founder and head florist</small></p>
+          </div>
+          <nav class="contents reveal" aria-labelledby="contents-title">
+            <h2 id="contents-title">{{ section.settings.heading_2 }}</h2>
+            <ol>
+              <li><a href="#season"><span class="n">04</span><span>The market report</span><span class="p">In season</span></a></li>
+              <li><a href="#subscriptions"><span class="n">06</span><span>Three sizes of Wednesday</span><span class="p">Subscriptions</span></a></li>
+              <li><a href="#events"><span class="n">08</span><span>Weddings and events</span><span class="p">Commissions</span></a></li>
+              <li><a href="#workshops"><span class="n">10</span><span>What's on in October</span><span class="p">Workshops</span></a></li>
+              <li><a href="#letters"><span class="n">12</span><span>Letters to the studio</span><span class="p">Reviews</span></a></li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "We don't do flowers...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Editor's letter"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "We don't do flowers for every occasion. We do flowers for <em>this week.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Most flowers in a shop have flown further than you did on your last holiday. They were cut ten days ago, chilled, boxed, and bred to survive the trip rather than to smell of anything. We started Anther because we were tired of arranging roses that had never seen weather."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "So we made one rule: if it did not grow within sixty miles of Kensington, we do not sell it. That means no peonies in November and no tulips in August. It also means dahlias the size of saucers right now, cosmos that sway, and garden roses that open in a day and fill the room."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "We arrange the way an editor builds an issue. We see what came in, find the story, and cut everything that does not serve it. Nothing sits in foam, and no plastic sleeves. Whatever does not sell by Friday goes to the compost at Hollowbrook, where it becomes next spring's beds."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_5",
+      "label": "Text 5",
+      "default": "If that sounds like your kind of flower shop, the rest of this issue is for you."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "In this issue"
+    }
+  ],
+  "presets": [
+    {
+      "name": "We don't do flowers...",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

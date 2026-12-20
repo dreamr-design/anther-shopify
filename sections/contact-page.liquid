@@ -1,0 +1,42 @@
+<section class="pagehead wrap" aria-labelledby="page-title">
+      <div class="runhead"><span>Anther Weekly, No. 39</span><span>Letters to the studio</span><span>p. 30</span></div>
+      <div class="pagehead__grid">
+        <div>
+          <p class="kicker">{{ section.settings.text }}</p>
+          <h1 id="page-title">{{ section.settings.heading }}</h1>
+        </div>
+        <p class="lede">{{ section.settings.text_2 }}</p>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Write to the studio.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Contact"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Write to <em>the studio.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "A subscription question, a wedding date, a seat at a workshop, or a stem you want to know more about. Every letter is read at the bench on Coral Street, and answered within two working days."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Write to the studio.",
+      "category": "Write to the studio: Anther Flower Studio"
+    }
+  ]
+}
+{% endschema %}

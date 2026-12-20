@@ -1,0 +1,70 @@
+<!-- In season this week --><section class="section" id="season" aria-labelledby="season-title">
+      <div class="wrap">
+        <div class="runhead"><span>Anther Weekly, No. 39</span><span>In season</span><span>p. 04</span></div>
+        <div class="market">
+          <figure class="market__photo" id="stem-photo">
+            <img class="is-active" data-stem="0" src="{{ 'img-stem-dahlia.jpg' | asset_url }}" alt="A single blush and cream dahlia head, every petal cupped, on a black ground" width="1600" height="1600">
+            <img data-stem="1" src="{{ 'img-stem-hydrangea.jpg' | asset_url }}" alt="Dense heads of deep blue hydrangea filling the frame" width="1600" height="1067" loading="lazy">
+            <img data-stem="2" src="{{ 'img-stem-rose.jpg' | asset_url }}" alt="A mass of soft pink, fully open garden roses" width="1100" height="1956" loading="lazy">
+            <img data-stem="3" src="{{ 'img-stem-sunflower.jpg' | asset_url }}" alt="A tall sunflower facing the camera above a field of sunflowers" width="1200" height="1800" loading="lazy">
+            <figcaption>Cut Monday, 28 Sep</figcaption>
+          </figure>
+          <div>
+            <p class="kicker">{{ section.settings.text }}</p>
+            <h2 id="season-title">{{ section.settings.heading }}</h2>
+            <p class="lede muted">{{ section.settings.text_2 }}</p>
+            <ul class="stems">
+              <li><button class="stem" type="button" aria-pressed="true" aria-controls="stem-photo" data-stem="0"><span class="stem__n">01</span><span class="stem__name">Dahlia <em>'Café au Lait'</em></span><span class="stem__mi">38 mi</span><span class="stem__meta">Hollowbrook Farm, Chester County. Vase life 5 to 6 days. At its peak until the first frost.</span></button></li>
+              <li><button class="stem" type="button" aria-pressed="false" aria-controls="stem-photo" data-stem="1"><span class="stem__n">02</span><span class="stem__name">Hydrangea <em>antique blue</em></span><span class="stem__mi">22 mi</span><span class="stem__meta">Two Rivers Flower Co., Bucks County. Vase life 8 to 10 days. Dries beautifully after.</span></button></li>
+              <li><button class="stem" type="button" aria-pressed="false" aria-controls="stem-photo" data-stem="2"><span class="stem__n">03</span><span class="stem__name">Garden rose <em>second flush</em></span><span class="stem__mi">51 mi</span><span class="stem__meta">Larkspur Lane, Lancaster. Vase life 4 to 5 days. Opens fully in a day and smells of tea.</span></button></li>
+              <li><button class="stem" type="button" aria-pressed="false" aria-controls="stem-photo" data-stem="3"><span class="stem__n">04</span><span class="stem__name">Sunflower <em>'Procut Plum'</em></span><span class="stem__mi">14 mi</span><span class="stem__meta">Mill Creek Growers, South Jersey. Vase life 7 to 9 days. Last cut of the year next week.</span></button></li>
+            </ul>
+            <a class="textlink" href="{{ section.settings.link_url | default: '/pages/pricing' }}">{{ section.settings.link }}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "The market report.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "In season this week"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The market <em>report.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "What the farms cut this Monday, where it came from, and how long it will last in your kitchen. Tap a stem to see it."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "link",
+      "label": "Link",
+      "default": "Get them in this Wednesday's box &rarr;"
+    },
+    {
+      "type": "url",
+      "id": "link_url",
+      "label": "Link: goes to",
+      "info": "Empty goes to /pages/pricing"
+    }
+  ],
+  "presets": [
+    {
+      "name": "The market report.",
+      "category": "Home"
+    }
+  ]
+}
+{% endschema %}

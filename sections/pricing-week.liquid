@@ -1,0 +1,38 @@
+<section class="section on-dark" aria-labelledby="week-title">
+      <div class="wrap">
+        <p class="kicker">{{ section.settings.text }}</p>
+        <h2 class="section-title" id="week-title">{{ section.settings.heading }}</h2>
+        <ol class="week">
+          <li><b>Sunday</b>Last call. Skip, pause, change size or leave a palette note before 9pm.</li>
+          <li><b>Monday</b>Fourteen farms cut at dawn. We collect by noon and write the market report.</li>
+          <li><b>Tuesday</b>Everything rests in cool water overnight, then we design and tie every box.</li>
+          <li><b>Wednesday</b>Doorstep delivery between 8am and 2pm, with a text when we're close.</li>
+        </ol>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Cut Monday. Yours by...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "How a week works"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Cut Monday. <em>Yours by Wednesday.</em>"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Cut Monday. Yours by...",
+      "category": "Subscriptions and rates: Anther Flower Studio"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,61 @@
+<section class="section section--flush" aria-labelledby="story-title">
+      <div class="wrap story">
+        <figure class="reveal">
+          <img src="{{ 'img-story-stall.jpg' | asset_url }}" alt="A flower stall on a stone street: roses and spray roses in wicker baskets and white crates, heather in pots, and a chalkboard price list" width="1600" height="1068">
+          <figcaption>Where it started: a Saturday stall, a chalkboard and whatever the farms had left.</figcaption>
+        </figure>
+        <div>
+          <h2 class="section-title" id="story-title">{{ section.settings.heading }}</h2>
+          <div class="columns">
+            <p class="dropcap">{{ section.settings.text }}</p>
+            <p>{{ section.settings.text_2 }}</p>
+            <p>{{ section.settings.text_3 }}</p>
+            <p>{{ section.settings.text_4 }}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "The story, so far.",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The story, <em>so far.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Ines Calloway spent nine years designing flowers for hotels in New York, working almost entirely with stems flown in from Colombia, Kenya and the Netherlands. They were beautiful, identical, and smelled of the cooler. In 2017 she moved home to Philadelphia, rented a Saturday stall at the Front Street market and sold only what three nearby farms had cut that week."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "The stall sold out by eleven most Saturdays. People kept asking whether she could just bring them flowers every week, so she did, on a bicycle, to forty homes. That list became the subscription, the subscription needed a room, and the room became a studio in the old Keystone print works on Coral Street."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "The print works still shapes how we think. Every week is an issue. The farms are our correspondents, Monday's cut is the news, and our job is to edit it into something worth putting on a table. We publish the market report so you know exactly what you are getting, and why."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "We are still small on purpose. Five of us, fourteen farms, one van, and a compost heap that we are unreasonably proud of."
+    }
+  ],
+  "presets": [
+    {
+      "name": "The story, so far.",
+      "category": "The studio: Anther Flower Studio, Kensington"
+    }
+  ]
+}
+{% endschema %}

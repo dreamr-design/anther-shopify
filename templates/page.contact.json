@@ -1,0 +1,27 @@
+{
+  "wrapper": "main#main",
+  "sections": {
+    "page": {
+      "type": "contact-page",
+      "settings": {}
+    },
+    "reply": {
+      "type": "contact-reply",
+      "settings": {}
+    },
+    "desks": {
+      "type": "contact-desks",
+      "settings": {}
+    },
+    "cta": {
+      "type": "contact-cta",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "reply",
+    "desks",
+    "cta"
+  ]
+}

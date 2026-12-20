@@ -1,0 +1,80 @@
+<section class="section band-2" aria-labelledby="desks-title">
+      <div class="wrap">
+        <div class="runhead"><span>Anther Weekly, No. 39</span><span>Who reads what</span><span>p. 31</span></div>
+        <h2 class="section-title" id="desks-title">{{ section.settings.heading }}</h2>
+        <div class="values">
+          <article><h3>{{ section.settings.heading_2 }}</h3><p>{{ section.settings.text }}</p></article>
+          <article><h3>{{ section.settings.heading_3 }}</h3><p>{{ section.settings.text_2 }}</p></article>
+          <article><h3>{{ section.settings.heading_4 }}</h3><p>{{ section.settings.text_3 }}</p></article>
+          <article><h3>{{ section.settings.heading_5 }}</h3><p>{{ section.settings.text_4 }}</p></article>
+        </div>
+      </div>
+    </section>
+
+{% schema %}
+{
+  "name": "Which bench your...",
+  "settings": [
+    {
+      "type": "inline_richtext",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Which bench your <em>letter lands on.</em>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_2",
+      "label": "Heading 2",
+      "default": "Subscriptions"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text",
+      "label": "Text",
+      "default": "Sizes, skipped weeks, palette notes and gift boxes go to Wren Halvorsen, who also drives Wednesday. Write before Sunday night and it counts for this week."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_3",
+      "label": "Heading 3",
+      "default": "Weddings and events"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_2",
+      "label": "Text 2",
+      "default": "Priya Nandakumar answers every enquiry with what will be growing on your date and a first estimate. We take twenty-four weddings a year, so earlier is kinder."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_4",
+      "label": "Heading 4",
+      "default": "Workshops"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_3",
+      "label": "Text 3",
+      "default": "Jules Okafor keeps the seat list. Private tables for teams of six to twelve run on Monday evenings, when the studio is full of the morning's cut."
+    },
+    {
+      "type": "inline_richtext",
+      "id": "heading_5",
+      "label": "Heading 5",
+      "default": "Farms and press"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "text_4",
+      "label": "Text 4",
+      "default": "Growers who want to join the fourteen, and anyone writing about seasonal flowers, reach Ines Calloway and Theo Marchetti. Theo replies from the van, so be patient."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Which bench your...",
+      "category": "Write to the studio: Anther Flower Studio"
+    }
+  ]
+}
+{% endschema %}
