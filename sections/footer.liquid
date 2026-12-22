@@ -4,11 +4,11 @@
         <div><p class="footer__blurb">{{ section.settings.text }}</p></div>
         <div><h2>{{ section.settings.heading }}</h2><ul><li><a href="{{ section.settings.link_url | default: '/' }}">{{ section.settings.link | escape }}</a></li><li><a href="{{ section.settings.link_2_url | default: '/pages/pricing' }}">{{ section.settings.link_2 | escape }}</a></li><li><a href="{{ section.settings.link_3_url | default: '/pages/about' }}">{{ section.settings.link_3 | escape }}</a></li><li><a href="{{ section.settings.link_4_url | default: '/blogs/news' }}">{{ section.settings.link_4 | escape }}</a></li><li><a href="{{ section.settings.link_5_url | default: '/pages/contact' }}">{{ section.settings.link_5 | escape }}</a></li></ul></div>
         <div><h2>{{ section.settings.heading_2 }}</h2><ul><li>{{ section.settings.text_2 | escape }}</li><li>{{ section.settings.text_3 | escape }}</li><li>{{ section.settings.text_4 | escape }}</li></ul></div>
-        <div><h2>{{ section.settings.heading_3 }}</h2><ul><li><a href="{{ section.settings.link_6_url | default: 'mailto:support@dreamr.design' }}">{{ section.settings.link_6 | escape }}</a></li><li><a href="{{ section.settings.link_7_url | default: '/pages/contact' }}">{{ section.settings.link_7 | escape }}</a></li><li><a href="{{ section.settings.link_8_url | default: '/#workshops' }}">{{ section.settings.link_8 | escape }}</a></li></ul></div>
+        <div><h2>{{ section.settings.heading_3 }}</h2><ul><li><a href="{{ section.settings.link_6_url | default: 'mailto:support@dreamrdesign.com' }}">{{ section.settings.link_6 | escape }}</a></li><li><a href="{{ section.settings.link_7_url | default: '/pages/contact' }}">{{ section.settings.link_7 | escape }}</a></li><li><a href="{{ section.settings.link_8_url | default: '/#workshops' }}">{{ section.settings.link_8 | escape }}</a></li></ul></div>
       </div>
       <p class="footer__word" aria-hidden="true">{{ section.settings.text_5 }}</p>
       <div class="footer__legal"><span>&copy; {{ 'now' | date: '%Y' }} {{ section.settings.text_6 | escape }}</span><span>{{ section.settings.text_7 | escape }}</span></div>
-      {% if settings.footer_credit %}<p class="theme-credit">Free theme by <a href="https://dreamr-design.github.io/dreamr-web" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>{% endif %}
+      {% if settings.footer_credit %}<p class="theme-credit">Free theme by <a href="https://dreamrdesign.com" rel="noopener">Dreamr</a>. Built with <a href="https://chatsy.ai" rel="noopener">Chatsy AI chat</a> and <a href="https://slapform.com" rel="noopener">Slapform forms</a>.</p>{% endif %}
     </div>
   </footer>
 
@@ -122,13 +122,13 @@
       "type": "text",
       "id": "link_6",
       "label": "Link 6",
-      "default": "support@dreamr.design"
+      "default": "support@dreamrdesign.com"
     },
     {
       "type": "url",
       "id": "link_6_url",
       "label": "Link 6: goes to",
-      "info": "Empty goes to mailto:support@dreamr.design"
+      "info": "Empty goes to mailto:support@dreamrdesign.com"
     },
     {
       "type": "text",
